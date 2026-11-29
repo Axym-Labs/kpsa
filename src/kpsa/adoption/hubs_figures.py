@@ -15,7 +15,7 @@ from kpsa.adoption.update_figures import STYLE, W  # noqa: E402
 
 from kpsa.adoption.qwen_hubs import ART  # noqa: E402
 
-BRAND, LIGHT, GREY = "#3F21B6", "#8C7AD3", "#9a9a9a"
+BRAND, LIGHT, GREY = "#3F007D", "#6950A3", "#9a9a9a"
 
 
 def setup():

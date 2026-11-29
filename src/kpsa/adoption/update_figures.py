@@ -13,7 +13,7 @@ import numpy as np  # noqa: E402
 
 ART = Path.home() / "main/workspace/kpsa-paper-internal/05_adoption_demo/artifacts/update"
 STYLE = Path.home() / ".claude/skills/sci-scientific-visualization/assets/paper.mplstyle"
-C = {"supervised": "#3F21B6", "dino": "#8C7AD3"}
+C = {"supervised": "#3F007D", "dino": "#6950A3"}
 LABEL = {"supervised": "Supervised ViT-B/16", "dino": "DINO ViT-B/16"}
 BLOCKS = np.arange(1, 13)
 W = 6.8
