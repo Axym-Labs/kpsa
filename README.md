@@ -74,3 +74,17 @@ The accompanying paper-artifact directory contains the frozen aggregate
 tables used for the reported figures, together with the figure-generation
 scripts. These aggregates allow the plots and numerical tables to be rebuilt
 without rerunning model inference.
+
+## Citation
+
+```bibtex
+@misc{wiest2026kpsa,
+  author        = {Wiest, Davide and Ariq, Ahanaf Hasan and Chowdhury, Abdul Monaf},
+  title         = {{Kernelized Parameter Sensitivity Atlases for Amortized Conditional Interpretability}},
+  year          = {2026},
+  eprint        = {2610.12737},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2610.12737}
+}
+```

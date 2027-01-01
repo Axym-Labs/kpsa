@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: Please cite the accompanying preprint.
+title: Kernelized Parameter Sensitivity Atlases for Amortized Conditional Interpretability
+type: software
+authors:
+- family-names: Wiest
+  given-names: Davide
+- family-names: Ariq
+  given-names: Ahanaf Hasan
+- family-names: Chowdhury
+  given-names: Abdul Monaf
+repository-code: https://github.com/Axym-Labs/kpsa
+preferred-citation:
+  type: article
+  title: Kernelized Parameter Sensitivity Atlases for Amortized Conditional Interpretability
+  authors:
+  - family-names: Wiest
+    given-names: Davide
+  - family-names: Ariq
+    given-names: Ahanaf Hasan
+  - family-names: Chowdhury
+    given-names: Abdul Monaf
+  journal: arXiv preprint arXiv:2610.12737
+  year: 2026
+  url: https://arxiv.org/abs/2610.12737
